@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="products_title">Shop</string>
+    <string name="products_search_hint">Search products…</string>
+    <string name="products_search_no_results">No products match \"%1$s\"</string>
+    <string name="product_added_to_cart">Added \"%1$s\" to basket</string>
+    <string name="product_add_to_cart_cd">Add %1$s to basket</string>
+
+    <string name="product_detail_title">Details</string>
+    <string name="product_detail_added_to_cart">Added to basket</string>
+    <string name="product_detail_add_to_basket">Add to basket</string>
+    <string name="navigate_back">Back</string>
+
+    <string name="error_product_not_found">This product could not be found.</string>
+    <string name="error_products_fetch_failed">Couldn\'t load products. Please try again.</string>
+    <string name="error_network">No connection. Check your network and retry.</string>
+</resources>

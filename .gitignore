@@ -1,0 +1,32 @@
+# Gradle build outputs — unanchored so it matches every module (app/, core/*/, feature/*/)
+build/
+.gradle/
+
+# Kotlin compiler daemon / build cache
+.kotlin/
+
+# Local machine configuration — contains the local Android SDK path, never shared
+local.properties
+
+# Android Studio / IntelliJ project files
+.idea/
+*.iml
+captures/
+.navigation/
+.externalNativeBuild/
+.cxx/
+
+# Signing — never commit keystores or signing credentials
+*.jks
+*.keystore
+keystore.properties
+
+# Build artifacts (normally already under build/, kept as a safety net)
+*.apk
+*.aab
+
+# Logs
+*.log
+
+# macOS
+.DS_Store

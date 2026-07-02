@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cart_title">Basket</string>
+    <string name="cart_clear_cd">Clear basket</string>
+    <string name="cart_remove_cd">Remove from basket</string>
+    <string name="cart_empty">Your basket is empty.</string>
+    <string name="cart_total_label">Total</string>
+    <string name="cart_checkout">Checkout (%1$d)</string>
+    <string name="cart_order_placed">Order placed — %1$s. Thank you!</string>
+</resources>

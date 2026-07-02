@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ShopApp</string>
+    <string name="nav_shop">Shop</string>
+    <string name="nav_basket">Basket</string>
+</resources>
